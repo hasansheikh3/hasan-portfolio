@@ -8,8 +8,10 @@ categories: ["Notes"]
 cover:
   image: "cover.jpg"
   alt: "An abstract blue gradient"
-  caption: "A generated placeholder cover — swap in your own image."
+  caption: "A generated placeholder cover. Swap in your own image."
 ShowToc: true
+build:
+  list: never
 ---
 
 Welcome to the first post on this site. This page is a placeholder: replace it with
@@ -51,7 +53,7 @@ download a smaller file than desktops.
 
 {{< responsive-img src="cover.jpg" alt="An abstract blue gradient" >}}
 
-You can also set a cover image in the front matter, as this post does — PaperMod
+You can also set a cover image in the front matter, as this post does. PaperMod
 renders it responsively on the post page and in listings.
 
 ## Next steps

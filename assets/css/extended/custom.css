@@ -18,3 +18,84 @@ body.list {
 .dark {
   --theme: #1d1e20;
 }
+
+/* --- Coming Soon banner --------------------------------------------------- */
+
+.coming-soon {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin: calc(var(--content-gap) * 0.5) 0 var(--content-gap);
+  padding: 14px 18px;
+  background: var(--entry);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.coming-soon-badge {
+  padding: 4px 12px;
+  border: 1px solid #0f766e;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #0f766e;
+  white-space: nowrap;
+}
+
+.dark .coming-soon-badge {
+  border-color: #5eead4;
+  color: #5eead4;
+}
+
+.coming-soon p {
+  margin: 0;
+  font-size: 15px;
+  color: var(--secondary);
+}
+
+/* --- Share row, under the post title (Medium style) ---------------------- */
+
+.post-header .share-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin: 18px 0 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+}
+
+.post-header .share-buttons li,
+.post-header .share-buttons a {
+  display: inline-flex;
+}
+
+.post-header .share-buttons a:not(:last-of-type) {
+  margin-inline-end: 0;
+}
+
+.post-header .share-buttons a {
+  color: var(--secondary);
+  transition: color 0.2s ease;
+}
+
+.post-header .share-buttons a:hover,
+.post-header .share-buttons a:focus {
+  color: #0f766e;
+}
+
+.dark .post-header .share-buttons a:hover,
+.dark .post-header .share-buttons a:focus {
+  color: #5eead4;
+}
+
+.post-header .share-buttons svg {
+  width: 21px;
+  height: 21px;
+}

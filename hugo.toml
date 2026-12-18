@@ -16,6 +16,10 @@ mainSections = ["posts"]
 [pagination]
   pagerSize = 10
 
+# Allow the hand-written HTML used by the Coming Soon banners.
+[markup.goldmark.renderer]
+  unsafe = true
+
 # JSON is required for PaperMod's client-side search.
 [outputs]
   home = ["HTML", "RSS", "JSON"]
@@ -25,7 +29,7 @@ mainSections = ["posts"]
 # ---------------------------------------------------------------------------
 [params]
   env = "production"
-  description = "Hasan Shaikh — notes on software, systems, and side projects."
+  description = "Hasan Shaikh: notes on software, systems, and side projects."
   author = "Hasan Shaikh"
   defaultTheme = "auto"
 
@@ -41,35 +45,31 @@ mainSections = ["posts"]
   images = ["images/og-cover.png"]
 
 [params.homeInfoParams]
-  Title = "Hello there"
+  Title = "Hasan Shaikh"
   Content = """
 I'm a network engineer who configures, codes, and automates networking
-systems for a living. I've spent 4 years at [**7GFuse**](https://www.7gfuse.com),
+systems for a living. I've spent four years at [**7GFuse**](https://www.7gfuse.com),
 building multi-WAN routing, VPN bonding, Deep Packet Inspection, and RADIUS based
-solutions on OpenWrt and embedded Linux. 
+solutions on OpenWrt and embedded Linux.
 
-A few things that I have worked with, or learned, are
+This site is where I share notes on software and systems, write up problems
+I run into, and keep track of the projects I'm working on.
 
-- **Routing Protocols :** OSPF, BGP, IS-IS, and EIGRP
-- **Switching Technologies :** VLANs, STP, Bonding (LACP/Etherchannel), VXLAN, MLAG (for Arista), and vPC (for Cisco)
-- **VPN Technologies :** OpenVPN, WireGuard, IPsec, and GRE
-- **Identity Management :** RADIUS, TACACS+, Cisco ISE, EntraID
-- **Programming Languages :** C++, Python, Bash scripting
-- **Operating Systems :** Linux (Debian, Ubuntu, OpenWrt), Windows
-- **Troubleshooting Tools :** Wireshark, tcpdump, iperf, ping, and traceroute
-- **Monitoring and Observability :** SNMP, Netflow
-- **Automation and Configuration Management :** Ansible, Git, Terraform, and CI/CD pipelines
-
-
-
+- **Routing :** OSPF, BGP, IS-IS
+- **Switching :** VLANs, STP, LACP, VXLAN, MLAG, vPC
+- **Tunneling :** WireGuard, IPsec, OpenVPN, GRE
+- **Identity :** RADIUS, TACACS+, Active Directory, EntraID
+- **Security :** Cisco ISE
+- **Code :** C++, Python, Bash
+- **Systems :** Linux (Debian, Ubuntu, OpenWrt), Windows
+- **Toolbox :** Wireshark, tcpdump, iperf, SNMP, Netflow
+- **Automation :** Ansible, Terraform, Git, CI/CD
 
 You can connect with me at
 
 - **E-mail:** [hasan@hasanshaikh.com](mailto:hasan@hasanshaikh.com)
 - **LinkedIn:** [Muhammad Hasan Shaikh](https://www.linkedin.com/in/muhammad-hasan-shaikh-49727414b/)
 - **GitHub:** [hasansheikh3](https://www.github.com/hasansheikh3)
-
-
 """
 
 [params.cover]
@@ -79,6 +79,8 @@ You can connect with me at
 [params.assets]
   theme_color = "#0ea5e9"
   msapplication_TileColor = "#0ea5e9"
+
+
 
 # Fill these in and remove the comments.
 # [[params.socialIcons]]
@@ -107,16 +109,6 @@ You can connect with me at
   weight = 2
 
 [[menu.main]]
-  name = "About"
-  url = "about/"
-  weight = 3
-
-[[menu.main]]
-  name = "Archive"
-  url = "archives/"
-  weight = 4
-
-[[menu.main]]
   name = "Search"
   url = "search/"
-  weight = 5
+  weight = 3

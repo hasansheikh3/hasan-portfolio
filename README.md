@@ -59,7 +59,7 @@ content/posts/my-new-post/
 
 ## Images
 
-Keep images inside the post's folder (or in `assets/`) — **never** in `static/`,
+Keep images inside the post's folder (or in `assets/`) and **never** in `static/`,
 because everything in `static/` is published at full size and cannot be processed
 by Hugo.
 
@@ -103,10 +103,10 @@ cover:
 
 ## Configuration
 
-- `hugo.toml` — site title, description, menus, social links, PaperMod options.
-- `netlify.toml` — build command and pinned Hugo version.
-- `assets/css/extended/custom.css` — your CSS overrides.
-- `content/about.md` — the About page.
+- `hugo.toml`: site title, description, menus, social links, PaperMod options.
+- `netlify.toml`: build command and pinned Hugo version.
+- `assets/css/extended/custom.css`: your CSS overrides.
+- `content/about.md`: the About page.
 
 Before going live, change `baseURL` in `hugo.toml` to your real domain.
 
